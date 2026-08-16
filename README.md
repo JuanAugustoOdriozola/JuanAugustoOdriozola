@@ -3,10 +3,10 @@
 I am a Full Stack Developer. I have worked on individual and team projects, which has allowed me to acquire both technical and collaborative skills. I am seeking opportunities to learn and grow professionally, while maintaining a focus on continuous improvement and genuine effectiveness.
 
 * 📬 How to reach me: juanodriozola2029@gmail.com
-* 💼 LinkedIn: [Juan Odriozola](www.linkedin.com/in/juanaugustoodriozola)
+* 💼 LinkedIn: [Juan Odriozola](https://www.linkedin.com/in/juanaugustoodriozola)
 
 ### Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/juanaugustoodriozola)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanaugustoodriozola)
 
 ### Languages and Tools:
 <p align="left">
