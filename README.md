@@ -1,6 +1,6 @@
 # Hola 👋, soy Juan Augusto Odriozola
 
-Soy Desarrollador Full Stack. He trabajado en proyectos individuales y en equipo, lo que me ha permitido adquirir habilidades tanto técnicas como colaborativas. Busco oportunidades para aprender y crecer profesionalmente, manteniendo un enfoque en la mejora continua y la efectividad genuina.
+Soy Desarrollador Full Stack con especial interés y enfoque en el **Backend**. He trabajado en proyectos individuales y en equipo, lo que me ha permitido adquirir habilidades tanto técnicas como colaborativas. Busco oportunidades para aprender y crecer profesionalmente, manteniendo un enfoque en la mejora continua y la efectividad genuina.
 
 * 📬 How to reach me: juanodriozola2029@gmail.com
 * 💼 LinkedIn: [Juan Odriozola](https://www.linkedin.com/in/juanaugustoodriozola)
