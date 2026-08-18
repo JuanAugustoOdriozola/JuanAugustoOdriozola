@@ -1,4 +1,4 @@
-#Hola 👋, soy Juan Augusto Odriozola
+# Hola 👋, soy Juan Augusto Odriozola
 
 Soy Desarrollador Full Stack. He trabajado en proyectos individuales y en equipo, lo que me ha permitido adquirir habilidades tanto técnicas como colaborativas. Busco oportunidades para aprender y crecer profesionalmente, manteniendo un enfoque en la mejora continua y la efectividad genuina.
 
