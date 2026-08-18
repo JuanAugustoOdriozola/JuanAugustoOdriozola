@@ -1,6 +1,6 @@
-# Hi 👋, I'm Juan Augusto Odriozola
+#Hola 👋, soy Juan Augusto Odriozola
 
-I am a Full Stack Developer. I have worked on individual and team projects, which has allowed me to acquire both technical and collaborative skills. I am seeking opportunities to learn and grow professionally, while maintaining a focus on continuous improvement and genuine effectiveness.
+Soy Desarrollador Full Stack. He trabajado en proyectos individuales y en equipo, lo que me ha permitido adquirir habilidades tanto técnicas como colaborativas. Busco oportunidades para aprender y crecer profesionalmente, manteniendo un enfoque en la mejora continua y la efectividad genuina.
 
 * 📬 How to reach me: juanodriozola2029@gmail.com
 * 💼 LinkedIn: [Juan Odriozola](https://www.linkedin.com/in/juanaugustoodriozola)
